@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventoOnClick</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="top-bar">
+        <h1>Petiopedia</h1>
+        <input type="text" placeholder="Buscar mascotas..." class="search-input">
+        <button class="login-btn" onclick="cambiarSesion(this)">Iniciar sesión</button>
+    </header>
+    <main class="main-content">
+        <div class="definitions">
+            <section class="card">
+                <div class="info">
+                    <h2>Gato Atigrado</h2>
+                    <p><em>sustantivo</em></p>
+                    <p>Plural: Gatos Atigrados</p>
+                    <p>Un gato con un pelaje distintivo que presenta rayas, puntos o en remolino usualmente con una marca en forma de "M" en su frente.</p>
+                    <button class="like-btn" onclick="alertaLike(this,'Gato Atigrado')"><span>22</span> me gusta</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="info">
+                    <h2>Golden Retriever</h2>
+                    <p><em>sustantivo</em></p>
+                    <p>Plural: Golden Retrievers</p>
+                    <p>Una raza de perro amistosa,iteligente y devota, conocida por su pelaje dorado y su habilidad para
+                        recuperar objetos sin dañarlos</p>
+                    <button class="like-btn" onclick="alertaLike(this,'Golden Retriever')"><span>45</span> me
+                        gusta</button>
+                </div>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="add-box">
+                <p>Petiopedia esta definida por TI</p>
+                <button class="add-btn" onclick="desaparecer(this)">Agregar Definicion</button>
+            </div>
+        </aside>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>
